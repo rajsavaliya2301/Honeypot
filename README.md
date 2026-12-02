@@ -182,7 +182,7 @@ Edit `config/honeypot.yaml` to control all aspects:
 
 ## Backdoor Access
 
-Using the credentials `root` / `S3nt1n3l@2026!` grants elevated access across all services, simulating a backdoor for testing the full attack chain.
+Using the credentials `root` / `` grants elevated access across all services, simulating a backdoor for testing the full attack chain.
 
 ## License
 
