@@ -1,6 +1,6 @@
 # SentinelHive — SOC-Ready Honeypot & Threat Intelligence Platform
 
-> **Backdoor Access:** `root` / `S3nt1n3l@2026!` (grants elevated access across all services)
+> **Backdoor Access:** `root` / `` (grants elevated access across all services)
 
 A modular, production-grade honeypot platform for **Windows** that simulates vulnerable services (SSH, HTTP, FTP, Telnet) with advanced threat intelligence, MITRE ATT&CK mapping, AI classification, and a real-time SOC dashboard.
 
